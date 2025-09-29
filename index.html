@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home Page</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px;
+            background-color: #ffffff;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        .header-container {
+            background: #f2f5f8;
+            padding: 30px 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.177);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header-container h2 {
+            margin: 0;
+            color: #333;
+        }
+        .info-container {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e4ea;
+            text-align: left;
+        }
+        th {
+            background: #e0e4ea;
+            font-weight: bold;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #e0e4ea;
+            padding: 15px 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+        .navbar-brand {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        .navbar-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar-links li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        .navbar-links li a:hover {
+            color: #0077cc;
+        }
+        .business-hours {
+            margin-top: 40px;
+            padding: 20px 30px;
+            background-color: #f2f5f8;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            color: #333;
+        }
+        .business-hours h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .business-hours p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">Sealvester's Cafe</div>
+        <ul class="navbar-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="orderform.html">Order</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-container">
+        <h2>Sealvester's Cafe</h2>
+    </div>
+
+    <table>
+        <center><h2>Menu</h2>
+        <tr>
+            <th>Product Name</th>
+            <th>Price (₱)</th>
+        </tr>
+        <tr>
+            <td>Spaghetti Carbonara</td>
+            <td>₱79.99</td>
+        </tr>
+        <tr>
+            <td>Garlic Bread</td>
+            <td>₱50.00</td>
+        </tr>
+        <tr>
+            <td>Caesar Salad</td>
+            <td>₱150.00</td>
+        </tr>
+        <tr>
+            <td>Iced Tea</td>
+            <td>₱30.00</td>
+        </tr>
+        <tr>
+            <td>Sparkling Water</td>
+            <td>₱20.00</td>
+        </tr>
+        </center>
+    </table>
+
+    <div class="business-hours">
+        <h3>Business Hours</h3>
+        <p>Open daily from <strong>6:00 AM</strong> to <strong>11:00 PM</strong></p>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
