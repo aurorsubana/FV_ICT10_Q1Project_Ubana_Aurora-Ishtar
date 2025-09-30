@@ -15,6 +15,7 @@ def display_info(event=None):
         message = "⚠️ Please select at least one item from the menu."
     else:
         items = ", ".join(selected_items)
-        message = f"✅ Order for {name}\n📍 Address: {address}\n📞 Contact: {contact}\n🧾 Items Ordered: {items}"
+        message = f"✅ Order for {name}\n📍 Address: {address}\n📞 Contact: {contact}\n🧾 Items Ordered: {items}" # Display the order summary
+
 
     document.getElementById("output").innerText = message
